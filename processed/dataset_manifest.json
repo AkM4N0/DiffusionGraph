@@ -1,0 +1,20 @@
+{
+  "activity": "C:\\Users\\liang\\Project\\higgs-twitter\\higgs-activity_time.txt",
+  "max_hops": 5,
+  "max_duration_hours": 6.0,
+  "min_nodes": 3,
+  "max_samples": 1,
+  "total_subgraphs": 1,
+  "splits": {
+    "train": 0,
+    "val": 0,
+    "test": 1
+  },
+  "files": {
+    "train": [],
+    "val": [],
+    "test": [
+      "C:\\Users\\liang\\Project\\processed\\test\\000000.pt"
+    ]
+  }
+}

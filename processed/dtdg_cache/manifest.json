@@ -1,0 +1,43 @@
+{
+  "activity": "C:\\Users\\liang\\Project\\higgs-twitter\\higgs-activity_time.txt",
+  "activity_fp": "6d7df032f652",
+  "delta_t_sec": 21600,
+  "max_nodes": 1024,
+  "max_events_per_day": 0,
+  "node_cap_mode": "propagation",
+  "skip_days": [
+    "2012-07-04"
+  ],
+  "sequences": [
+    {
+      "seq_id": "higgs_2012-07-01",
+      "day": "2012-07-01",
+      "n_events": 4170
+    },
+    {
+      "seq_id": "higgs_2012-07-02",
+      "day": "2012-07-02",
+      "n_events": 16074
+    },
+    {
+      "seq_id": "higgs_2012-07-03",
+      "day": "2012-07-03",
+      "n_events": 33502
+    },
+    {
+      "seq_id": "higgs_2012-07-05",
+      "day": "2012-07-05",
+      "n_events": 98642
+    },
+    {
+      "seq_id": "higgs_2012-07-06",
+      "day": "2012-07-06",
+      "n_events": 37447
+    },
+    {
+      "seq_id": "higgs_2012-07-07",
+      "day": "2012-07-07",
+      "n_events": 16846
+    }
+  ]
+}
